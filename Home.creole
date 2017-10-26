@@ -1,4 +1,4 @@
 Welcome to the torspider wiki!
 
-* [Task states](https://github.com/skrushinsky/torspider/wiki/Task-States)
+* [[https://github.com/skrushinsky/torspider/wiki/Task-States|Task States]]
 * Extending
