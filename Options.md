@@ -9,3 +9,8 @@
 | workers            | int      | Number of asyncronous workers           | 10               |
 | follow_outer_links | bool     | Should we follow links to other sites?  | True             |
 | follow_inner_links | bool     | Should we traverse the same site?       | True             |
+
+Note:
+
+* Options from **local.conf** override those from  **default.conf**.
+* Options from command line override those from both the configuration files.
