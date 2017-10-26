@@ -1,6 +1,6 @@
 By "task" I mean an URL to be visited. 
 
-
+![Task States](https://github.com/skrushinsky/torspider/blob/master/doc/img/task_states.png)
 
 Lifecycle of a task consists of 3 stages:
 
