@@ -1,0 +1,11 @@
+| **name**           | **type** | **description**                         | **default**      |
+|--------------------|----------|-----------------------------------------|------------------|
+| proxy              | str      | HTTP proxy                              | 'localhost:8118' |
+| connect_timeout    | float    | connect timeout in seconds              | 10.0             |
+| request_timeout    | float    | request timeout in seconds              | 20.0             |
+| validate_cert      | bool     | should we validate SSL certificate?     | False            |
+| max_pages          | int      | Maximum pages to traverse, 0 - no limit | 100              |
+| clear_tasks        | bool     | Clear existing data                     | False            |
+| workers            | int      | Number of asyncronous workers           | 10               |
+| follow_outer_links | bool     | Should we follow links to other sites?  | True             |
+| follow_inner_links | bool     | Should we traverse the same site?       | True             |
