@@ -80,6 +80,7 @@ until you read **page.language** property.
 * **as_dict()**: returns dictionary, containing all page attributes, which
                   maty be futher serialized.
 
+- - -
 
 See:
 
