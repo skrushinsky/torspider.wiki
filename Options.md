@@ -16,7 +16,7 @@ Please, note: when defining options via command-line, you have to substitute und
 | **connect_timeout**    | float    | connect timeout in seconds               | 10.0             |
 | **request_timeout**    | float    | request timeout in seconds               | 20.0             |
 | **validate_cert**      | bool     | should we validate SSL certificate?      | False            |
-| **max_pages**          | int      | Maximum pages to traverse, 0 - no limit  | 100              |
+| **max_pages**          | int      | Maximum pages to traverse                | 100              |
 | **clear_tasks**        | bool     | Clear existing data                      | False            |
 | **workers**            | int      | Number of asynchronous workers           | 10               |
 | **follow_outer_links** | bool     | Should we follow links to other sites?   | True             |
