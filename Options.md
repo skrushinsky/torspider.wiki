@@ -1,3 +1,10 @@
+## Available options
+
+You may define options in local.conf file or manually, via command-line arguments.
+
+* Options from **local.conf** override those from  **default.conf**.
+* Options from command line override those from both the configuration files.
+
 | **name**           | **type** | **description**                          | **default**      |
 |--------------------|----------|------------------------------------------|------------------|
 | proxy              | str      | HTTP proxy                               | 'localhost:8118' |
@@ -11,7 +18,5 @@
 | follow_inner_links | bool     | Should we traverse the same site?        | True             |
 | throttling_ratio   | float    | minimal completed to pending tasks ratio | 0.9              |
 
-Note:
-
-* Options from **local.conf** override those from  **default.conf**.
-* Options from command line override those from both the configuration files.
+Please, note: when defining options via command-line, you have to substitute underscores with hyphens, e.g.: 
+* `connect_timeout --> connect-timeout`
