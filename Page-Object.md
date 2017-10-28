@@ -10,7 +10,7 @@ Page is an object, passed to consumer functions. Contains properties of successf
 * **meta**: dictionary of meta-tags
 * **text**: page content as plain text
 * **language**: content language (two-letter code)
-* **links**: dictionary of inner and outer links from the page:
+* **links**: dictionary of inner and outer links from the page:<br>
              `{'inner': [...], `outer`: [...] }`
 * **language**: content language (two-letter code)
 * **headers**: important HTTP response headers
