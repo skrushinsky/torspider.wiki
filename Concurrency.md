@@ -12,4 +12,7 @@ $ seq 10 | xargs -Iz -P10 torspider
 Each process may include many workers. Of course, this is an extreme case!
 
 - - -
+
+## Footnotes
+
 **<a name="footnote-1">1</a>**: Alternatives to _asynchronous_ multitasking are _multi-threading_ and _multi-processing_. Asynchronous design is considered the most efficient, provided that there are no _blocking_ procedures. 
