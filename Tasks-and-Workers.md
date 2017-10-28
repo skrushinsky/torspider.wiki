@@ -15,7 +15,9 @@ Each process may include many workers. Of course, this is an extreme case!
 
 ## The Workflow
 
-As soon as new URL is available, worker tries to get corresponding web page. Whatever is the result — success or failure, it is propagated to available consumers<sup>[2](#footnote-2)</sup> and recorded to inner Redis structures. Next, links are extracted and appended to the PENDING queue.
+1. As soon as new URL is available, worker tries to get corresponding web page. 
+1. Whatever is the result — success or failure, it is propagated to available consumers<sup>[2](#footnote-2)</sup> and recorded to inner Redis structures. 
+1. Links are extracted and appended to the PENDING queue.
 
 ## Task States
 
@@ -30,6 +32,20 @@ Lifecycle of a task consists of 3 stages:
 * **failure** if worker failed to process the task, otherwise: **success**.
 
 Technically, all of these states are represented by Redis sets. Additionally, the **pending** state is based on a list.
+
+
+## Throttling
+
+Sometimes pending tasks queues grows much faster then the set of completed tasks. This usually happens when the crawler is allowed to follow external links, so that each passed page adds a dozen of new URLs to be visited. One way to control the speed of tasks growth is method often called _throttling_.
+
+After a page is successfully parsed, worker calculates ratio of completed tasks to pending ones:
+
+```
+ratio = completed / pending
+```
+
+If the result is less than **throttling_ratio** option, which means that there are too many pending tassks, the worker instead of adding new tasks, takes the next task from the queue. 
+
 
 - - -
 
