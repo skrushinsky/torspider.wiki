@@ -17,3 +17,7 @@ Page is an object, passed to consumer functions. Contains properties of successf
 
 NOTE: most of the properties are initialized lazily. E.g., if **language** will not be detected
 until you read **page.language** property.
+
+## Useful methods
+
+* **as_dict()**: returns dictionary, containing all page attributes, which maty be futher serialized.
