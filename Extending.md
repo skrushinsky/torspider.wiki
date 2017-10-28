@@ -1,13 +1,8 @@
-The program is *pluggable*. Briefly speaking, its primary responsibility is to
-traverse the network following a set of rules. **How to use the results** is
-entirely up to plugins. In one user scenario each page must be parsed and saved
-to a database. Some other scenario requires extracting some special information 
-from the page, such as stock prices.
+The program is *pluggable*. Briefly speaking, its primary responsibility is to traverse the network following a set of rules. **How to use the results** is entirely up to plugins. In one scenario each page must be parsed and saved to a database. Another scenario may require extracting from the page some special information, such as stock prices.
 
 ## Entry points
 
-Pluggability is based on [setuptools](https://setuptools.readthedocs.io/en/latest/)
-**entry points**. Please, see **setup.py** file.
+Pluggability is based on [setuptools](https://setuptools.readthedocs.io/en/latest/) **entry points**. Please, see **setup.py** file.
 
 ```
 entry_points = {
@@ -18,10 +13,7 @@ entry_points = {
 }
 ```
 
-An external Python application may declare in its **setup.py** the same entry
-points and register functions that implement some business logging. For instance,
-**torspider-mongo** plugin saves report to [MongoDB](https://docs.mongodb.com/manual/).
- It has following lines in its setup:
+An external Python application may declare in its **setup.py** the same entry points and register functions that implement some business logging. For instance, **torspider-mongo** plugin saves report to [MongoDB (https://docs.mongodb.com/manual/). It has following lines in its setup:
 
 ```
 entry_points = {
@@ -87,9 +79,6 @@ until you read **page.language** property.
 
 * **as_dict()**: returns dictionary, containing all page attributes, which
                   maty be futher serialized.
-
-
-
 
 
 See:
