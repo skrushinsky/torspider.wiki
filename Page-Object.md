@@ -1,4 +1,4 @@
-Page is an object, passed to consumer functions. Contains properties of successfully loaded page.
+Page is an object, passed to consumer functions. Contains properties of successfully loaded web page.
 
 ## Available properties
 
