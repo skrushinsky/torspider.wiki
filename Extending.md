@@ -40,9 +40,9 @@ to a database, should be done here. The application calls this before starting w
 Called by the workers after successfull or unsuccessfull request. The handler
 function will be called with a dictionary, consisting of:
 
-* **url** : absolute URL-address of the task/
+* **url** : absolute URL-address of the task
 * **error** : error message<sup>[1](#footnote-1)</sup>
-* **page** : [Page Object (/skrushinsky/torspider/wiki/Page-Object) that may be queried for
+* **page** : [Page Object](/skrushinsky/torspider/wiki/Page-Object) that may be queried for
              misc. page attributes: title, text, meta-tags, language etc.<sup>[2](#footnote-2)</sup>
 
 #### torspider_done
