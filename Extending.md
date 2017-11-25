@@ -1,4 +1,4 @@
-The program is *pluggable*. Briefly speaking, its primary responsibility is to traverse the network following a set of rules. **How to use the results** is entirely up to plugins. In one scenario each page must be parsed and saved to a database. Another scenario may require extracting from the page some special information, such as stock prices.
+The program is *pluggable*. Briefly speaking, its primary responsibility is to traverse the network following a set of rules. **How to use the results** is entirely up to plugins. In one scenario each page may be parsed and saved to a database. Another scenario may require extracting from the page some special information, such as stock prices.
 
 ## Entry points
 
